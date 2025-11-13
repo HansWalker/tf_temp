@@ -31,8 +31,8 @@ fsspec==2024.9.0
 future==0.18.2
 gitdb==4.0.2
 GitPython==3.1.0
-google-auth==1.35.0
-google-auth-oauthlib==1.0.0
+google-auth>=2.15.0
+google-auth-oauthlib>=1.0.0
 gql==0.2.0
 graphql-core==1.1
 grpcio==1.70.0
@@ -101,7 +101,7 @@ platformdirs==4.3.6
 prometheus-client==0.7.1
 promise==2.3
 prompt-toolkit==3.0.5
-protobuf==5.29.5
+protobuf>=3.19.6
 psutil==5.9.8
 ptyprocess==0.6.0
 py-trees==0.8.3
@@ -162,7 +162,7 @@ transforms3d==0.4.1
 triton==2.1.0
 typing-extensions==4.1.1
 ujson==5.9.0
-urllib3==1.25.8
+urllib3>=1.26.11
 wandb==0.16.6
 watchdog==0.10.2
 wcwidth==0.1.9
